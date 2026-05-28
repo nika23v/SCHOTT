@@ -1,0 +1,12 @@
+{
+    "title": "Study of Implantable Glucose Sensor",
+    "condition": "Diabetes",
+    "phase": "N/A",
+    "status": "Completed",
+    "sponsor": "Senseonics, Inc.",
+    "country": "USA",
+    "signal": "Implantable continuous glucose monitoring",
+    "why_schott": "Need for hermetic protection of implant electronics",
+    "link": "https://clinicaltrials.gov/study/NCT02345967"
+}
+
